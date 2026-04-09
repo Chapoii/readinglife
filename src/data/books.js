@@ -25,7 +25,7 @@ export const books = [
   {
     id: 3,
     title: '持续买入',
-    author: '孟岩',
+    author: '尼克·马吉奥利',
     category: '理财投资',
     tags: ['投资', '定投', '财富'],
     readDate: '2024-03-10',
@@ -58,7 +58,7 @@ export const books = [
   {
     id: 6,
     title: '内容即品牌',
-    author: '刘润',
+    author: '刘飞',
     category: '商业',
     tags: ['品牌', '营销', '内容'],
     readDate: '2024-06-08',
